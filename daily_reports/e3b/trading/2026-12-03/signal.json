@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-02T00:00:00",
-  "close": 45.83000183105469,
-  "p_up": 0.5331533690622768,
-  "signal": "BUY",
+  "date": "2026-12-03T00:00:00",
+  "close": 46.415000915527344,
+  "p_up": 0.3190359532754811,
+  "signal": "SELL",
   "entry_threshold": 0.48,
   "exit_threshold": 0.35,
   "trail_pct": 0.2,
@@ -41,14 +41,14 @@
     "target_close",
     "target_high"
   ],
-  "train_samples": 3954,
+  "train_samples": 3955,
   "alert_type": "action",
   "is_repeat": false,
   "signal_changed": true,
-  "previous_signal": "HOLD",
-  "previous_dir": "2026-12-02",
-  "headline": "\ud83d\udce2 \u041d\u041e\u0412\u042b\u0419 \u0421\u0418\u0413\u041d\u0410\u041b: HOLD \u2192 BUY",
-  "explanation": "\u041c\u043e\u0434\u0435\u043b\u044c \u0441\u043c\u0435\u043d\u0438\u043b\u0430 \u0441\u0438\u0433\u043d\u0430\u043b \u0441 \u00abHOLD\u00bb \u043d\u0430 \u00abBUY\u00bb.",
-  "run_time_utc": "043009",
+  "previous_signal": "BUY",
+  "previous_dir": "2026-12-03",
+  "headline": "\ud83d\udce2 \u041d\u041e\u0412\u042b\u0419 \u0421\u0418\u0413\u041d\u0410\u041b: BUY \u2192 SELL",
+  "explanation": "\u041c\u043e\u0434\u0435\u043b\u044c \u0441\u043c\u0435\u043d\u0438\u043b\u0430 \u0441\u0438\u0433\u043d\u0430\u043b \u0441 \u00abBUY\u00bb \u043d\u0430 \u00abSELL\u00bb.",
+  "run_time_utc": "125851",
   "run_date_utc": "2026-12-03"
 }
