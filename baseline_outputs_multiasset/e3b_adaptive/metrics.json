@@ -19,7 +19,7 @@
   "kurtosis": 12.939,
   "psr": 1.0,
   "dsr": 0.0,
-  "n_predictions": 2940,
+  "n_predictions": 2970,
   "experiment": "e3b_ensemble_breakout",
   "features_pool": 105,
   "features_top_k": 30,
