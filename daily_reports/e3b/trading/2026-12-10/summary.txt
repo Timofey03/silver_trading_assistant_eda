@@ -1,4 +1,4 @@
-E3b Daily Trading Signal — 2026-12-10 @ 080000 UTC
+E3b Daily Trading Signal — 2026-12-10 @ 202910 UTC
 ==================================================
 
   Alert type:     INFO
@@ -6,8 +6,8 @@ E3b Daily Trading Signal — 2026-12-10 @ 080000 UTC
   Сигнал «SELL» уже был выдан в 2026-12-10. Если уже отреагировал — повторно ничего делать не нужно.
 
   Date:           2026-12-10T00:00:00
-  Silver close:   $45.45
-  Probability:    p_up = 0.2425
+  Silver close:   $43.91
+  Probability:    p_up = 0.2068
   Current signal: SELL
   Previous:       SELL (2026-12-10)
 
