@@ -1,0 +1,23 @@
+E3b Daily Trading Signal — 2027-01-02 @ 002421 UTC
+==================================================
+
+  Alert type:     INFO
+  ℹ Сигнал не изменился
+  Сигнал «BUY» уже был выдан в 2027-01-01. Если уже отреагировал — повторно ничего делать не нужно.
+
+  Date:           2026-12-31T00:00:00
+  Silver close:   $42.44
+  Probability:    p_up = 0.8936
+  Current signal: BUY
+  Previous:       BUY (2027-01-01)
+
+Trade execution params:
+  Entry threshold:  0.48
+  Exit threshold:   0.35
+  Trailing stop:    20%
+  Max hold:         30 days
+  Cooldown:         25 days
+
+Model params:
+  Features used:    30
+  Train samples:    3974
